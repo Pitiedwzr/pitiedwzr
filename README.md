@@ -1,4 +1,8 @@
-## Hi there 👋
+## 👋 A little about me...
+- Student majoring in Computer Science
+- Python Developer
+- Language: English, Chinese
+- Currently learning Java and Japanese
 
 <!--
 **Pitiedwzr/pitiedwzr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
