@@ -35,12 +35,6 @@ I run a personal cloud instance where I experiment with:
 - 🛡️ Managing network environments (Tailscale, SSH, firewall configuration)
 - 🔄 Automating deployments and daily workflows
 
----
-
-### 📬 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-username)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-
 <!-- Optional GitHub Stats: remove comment tags to enable -->
 <!--
 <p align="center">
