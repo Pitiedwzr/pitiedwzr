@@ -25,6 +25,7 @@ I'm a CS student who loves building backend tools, playing with Python, and tink
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+<!--
 ---
 
 ### 🧪 The Cloud Lab Setup
@@ -34,7 +35,7 @@ I run a personal cloud instance where I experiment with:
 - 🐳 Containerizing microservices and tools with **Docker**
 - 🛡️ Managing network environments (Tailscale, SSH, firewall configuration)
 - 🔄 Automating deployments and daily workflows
-
+-->
 <!-- Optional GitHub Stats: remove comment tags to enable -->
 <!--
 <p align="center">
